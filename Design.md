@@ -1,1 +1,1 @@
-![Class Diagram](/Images/Class Diagram.jpeg)
+![Class Diagram](Images/Diagrams/Class Diagram.jpeg)
