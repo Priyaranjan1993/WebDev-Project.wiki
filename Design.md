@@ -4,8 +4,9 @@ Explanation Of Design
 The Find Doctors Application is tool meant for people and patients mainly. It helps people find doctors easily,according to their requirements,find their information, their place of work, office hours, book appointment with them and do a whole lot of things which makes the life of patients easy.
 
 Class Diagram
-===============
-![](https://github.com/Priyaranjan1993/WebDev-Project/blob/master/Images/Sequence%20Diagram.jpeg)
+==============
+
+![](https://github.com/Priyaranjan1993/WebDev-Project/blob/master/Images/Class%20Diagram.jpeg)
 
 The class diagram consists of mainly 7 entities and 1 enumeration.
 1. The User entity consists the of main user information that is necessary for a person to be recognized by the system.
@@ -32,4 +33,6 @@ The class diagram consists of mainly 7 entities and 1 enumeration.
 8. The Category enumeration contain the category type of the doctor which is required while the doctor is registrating 
    himself for the application.  
 
-![](https://github.com/Priyaranjan1993/WebDev-Project/blob/master/Images/Class%20Diagram.jpeg)
+Sequence Diagram
+==================
+![](https://github.com/Priyaranjan1993/WebDev-Project/blob/master/Images/Sequence%20Diagram.jpeg)
