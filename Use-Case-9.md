@@ -1,1 +1,5 @@
-Use Case 9
+Step 1: User logs in with credentials "admin/admin"
+
+Step 2: User lands in profile page. Go to "Admin" present in the navigation bar.
+
+Step 3: The user lands in the Admin page where he can see all the users being listed in different cards with different color coding for users and doctors in the user icon. The admin users are not listed in the list.
