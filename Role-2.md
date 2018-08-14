@@ -1,3 +1,5 @@
+**bob/bob**
+
 1.This is a normal user.
 
 2.Manage his profile by updating data.
