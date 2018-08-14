@@ -14,4 +14,4 @@ Step 7. Choose one Doctor and the user will find one "Find Info" button in that 
 
 Step 8. This will take the user to a different page where the user can see the Doctor's Bio and his other details.
 
-Step 9. Along with Doctor's bio, there is a section "Users who took appointments with the Doctor". Here the user can all other users who have taken an appointment with the doctor in the past.
+Step 9. Along with Doctor's bio, there is a section "Users who took appointments with the Doctor". Here the user can all other users who have taken an appointment with the doctor in the past. The user can see those user's username, email and phone number.
