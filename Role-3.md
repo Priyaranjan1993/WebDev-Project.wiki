@@ -11,3 +11,5 @@
 5. Can see user's information and his uploaded documents for any user's appointments requested to him.
 
 6. Can search for other doctor and see their information.
+
+***** Dr Sara Garrido's username is charlie
